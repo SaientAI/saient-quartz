@@ -1,16 +1,21 @@
 # Quartz
 
+**Saient on Android** · [Get the app on Google Play](https://play.google.com/store/apps/details?id=uk.co.saient.app) · [Device requirements](https://saient.co.uk/mobile#requirements) · [On-device image tests](https://saient.co.uk/android-image-generator)
+
+The 0.2.0 Android app uses a separate Wan 2.2 5B video engine on supported phones. See the [720p phone render and settings](https://saient.co.uk/wan-5b-on-android). The Galaxy S24 demonstration below records earlier work with Wan 2.1.
+
+## The Quartz runtime
+
 Quartz is the on-device inference engine behind [Saient](https://saient.co.uk) —
 a from-scratch Rust runtime (no llama.cpp, no ggml, no Candle, no
 PyTorch/libtorch) that runs LLM chat and image generation entirely on a
 phone or desktop, no cloud round-trip.
 
-**It's the engine that made this possible:** Saient mobile generates
-full text-to-video clips — [Wan2.1 T2V](https://github.com/Wan-Video/Wan2.1),
+In the earlier Android demonstration, Saient generated
+text-to-video clips — [Wan2.1 T2V](https://github.com/Wan-Video/Wan2.1),
 1.3B parameters — running end-to-end, locally, on a stock Samsung Galaxy
-S24's Vulkan GPU. Same phone also runs LLM chat and SDXL image
-generation locally through this engine. No server, no API key, nothing
-leaves the device.
+S24's Vulkan GPU. On the same phone Quartz ran LLM chat and SDXL image
+generation locally.
 
 📹 **[End-to-end proof video](https://youtu.be/ZXc5hBgoro0)** — a full
 on-device generation recorded with Wi-Fi and mobile data switched off,
